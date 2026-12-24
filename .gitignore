@@ -3,5 +3,12 @@ dist/
 .env
 .env.*
 !.env.example
+target/
+backend/java-api/maven.zip
+backend/java-api/apache-maven-3.9.6/
+__pycache__/
+*.pyc
+.venv/
+venv/
 .DS_Store
 *.log
